@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Hamburg RP - Privát Szerver</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #050505;
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, .nav-brand {
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .hero-section {
+            /* A háttérkép beállítása a feltöltött fájl alapján */
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(5, 5, 5, 1)), 
+                        url('https://files.oaiusercontent.com/file-67hP3kYm29K7VvG1Dk62XW');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Parallaxis hatás görgetésnél */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .emergency-border {
+            border-left: 4px solid #ef4444;
+        }
+
+        .glass-card {
+            background: rgba(20, 20, 20, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px rgba(255, 255, 255, 0.1) solid;
+            border-radius: 0.5rem;
+            transition: transform 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .btn-join {
+            background: #22c55e;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(34, 197, 94, 0.2);
+        }
+
+        .btn-join:hover {
+            background: #16a34a;
+            transform: scale(1.05);
+            box-shadow: 0 0 25px rgba(34, 197, 94, 0.5);
+        }
+
+        .btn-discord {
+            background: #5865F2;
+            transition: all 0.3s ease;
+        }
+
+        .btn-discord:hover {
+            background: #4752c4;
+            transform: scale(1.05);
+        }
+
+        .police-light {
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigáció -->
+    <nav class="fixed w-full z-50 px-6 py-4 bg-black/80 border-b border-red-600/30 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3 nav-brand">
+                <i class="fas fa-siren text-red-600 police-light"></i>
+                <span class="text-xl font-black tracking-widest uppercase italic">Emergency <span class="text-blue-500">Hamburg</span></span>
+            </div>
+            <div class="hidden md:flex space-x-6 font-bold uppercase text-xs tracking-tighter items-center">
+                <a href="#home" class="hover:text-red-500 transition-colors">Kezdőlap</a>
+                <a href="#jobs" class="hover:text-red-500 transition-colors">Frakciók</a>
+                <a href="https://www.roblox.com/games/start?placeId=7711635737&launchData=reservedServerId=3e2b93be-5dc8-42dc-8950-5cce567c4f1e" class="bg-green-600 text-white px-4 py-1 rounded hover:bg-green-500 transition-all flex items-center gap-2">
+                    <i class="fas fa-play text-[10px]"></i> Privát Szerver
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section px-4">
+        <div class="max-w-5xl">
+            <div class="inline-block bg-blue-600 text-white text-[10px] font-bold px-4 py-1.5 rounded-full mb-6 uppercase tracking-[0.2em] shadow-lg shadow-blue-900/40">
+                Közösségi Privát Szerver Aktív
+            </div>
+            <h1 class="text-6xl md:text-8xl font-black mb-6 drop-shadow-2xl uppercase italic tracking-tighter">
+                Csatlakozz a <br><span class="text-red-600">Bevetéshez!</span>
+            </h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200 font-light max-w-2xl mx-auto leading-relaxed drop-shadow-md">
+                Kattints az indítás gombra és csatlakozz közvetlenül a fenntartott hamburgi szerverünkhöz. Reális RP, szigorú szabályok, profi csapat.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://www.roblox.com/games/start?placeId=7711635737&launchData=reservedServerId=3e2b93be-5dc8-42dc-8950-5cce567c4f1e" class="btn-join px-12 py-4 rounded-sm font-black uppercase tracking-widest text-sm flex items-center justify-center gap-3">
+                    <i class="fas fa-play"></i> Belépés a Szerverre
+                </a>
+                <a href="#" class="btn-discord px-12 py-4 rounded-sm font-black uppercase tracking-widest text-sm transition-all flex items-center justify-center gap-3">
+                    <i class="fab fa-discord"></i> Discord Közösség
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Info Section -->
+    <section id="jobs" class="py-24 px-6 bg-[#050505]">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Rendőrség -->
+                <div class="glass-card p-8 emergency-border border-blue-600">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-shield-alt text-blue-500 text-2xl"></i>
+                        <h3 class="text-xl font-bold uppercase">ORFK</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6">Az ORFK várja a jelentkezőket. Járőrözz és tarts fent a rendet Hamburg utcáin!</p>
+                    <span class="inline-block bg-blue-900/30 text-blue-500 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded border border-blue-800/50">Status: Tagfelvétel Zárva</span>
+                </div>
+                <!-- Tűzoltóság -->
+                <div class="glass-card p-8 emergency-border border-red-600">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-fire-extinguisher text-red-500 text-2xl"></i>
+                        <h3 class="text-xl font-bold uppercase">Tűzoltóság</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6">A lánglovagoknak mindig van dolga. Legyél te is a csapat tagja! Pályázd meg discordon.</p>
+                    <span class="inline-block bg-red-900/30 text-red-500 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded border border-red-800/50">Status: Magas prioritás</span>
+                </div>
+                <!-- Szerver Infó -->
+                <div class="glass-card p-8 emergency-border border-green-500">
+                    <div class="flex items-center gap-3 mb-4">
+                        <i class="fas fa-server text-green-500 text-2xl"></i>
+                        <h3 class="text-xl font-bold uppercase">Szerver Infó</h3>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6">Ez egy dedikált privát szerver, ahol csak a közösség tagjai játszanak.</p>
+                    <div class="flex items-center gap-2">
+                         <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                         <span class="text-green-500 text-[10px] font-bold uppercase tracking-widest">ID: Reserved_3e2b</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 bg-black border-t border-red-600/20 text-center">
+        <p class="text-gray-500 text-xs mb-4">© 2026 Emergency Hamburg RP Fan Project</p>
+        <div class="flex justify-center gap-6">
+            <a href="https://www.roblox.com/games/7711635737" class="text-gray-400 hover:text-white transition-colors text-xs uppercase font-bold">Eredeti Játék</a>
+            <a href="#" class="text-gray-400 hover:text-white transition-colors text-xs uppercase font-bold">Szabályzat</a>
+        </div>
+    </footer>
+
+</body>
+</html>  
